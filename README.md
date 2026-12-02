@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of South Carolina
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of South Carolina, United States, which global-law reads at `united-states/south-carolina-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of South Carolina, United States, which global-law reads at `united-states/south-carolina/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of South Carolina in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 2,895 decisions from 1700-05-08 to the end of the source (S.C.L., Rec. Co. Ch. (S.C.), S.E.2d, S.C. Eq., F. Cas., S.C.).
